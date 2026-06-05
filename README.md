@@ -1,6 +1,6 @@
 # FetLife Search
 
-![screenshot](docs/screenshot.png)
+`Manifest V3` · `Chrome extension` · `client-side search`
 
 A side-panel Chrome extension that turns FetLife's free-text search into a structured discovery tool. Layer client-side filters on top of any text query, place URL, or group URL — age, sex, role, orientation, account type, distance from home, looking-for, free-text in bio — without ever leaving the page.
 
